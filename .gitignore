@@ -1,0 +1,7 @@
+kanshi/
+nvim/
+*-bak
+rslsync/
+sway*
+systemd/
+

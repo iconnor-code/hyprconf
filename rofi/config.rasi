@@ -1,0 +1,9 @@
+configuration {
+	modi: "window,drun,run,ssh,combi";
+	// font: "hack 12";
+	combi-modi: "window,drun,ssh";
+	icon-theme: "Papirus";
+}
+//@theme "solarized"
+
+@theme "/usr/share/rofi/themes/glue_pro_blue.rasi"
